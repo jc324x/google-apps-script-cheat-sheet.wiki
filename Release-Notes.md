@@ -1,17 +1,21 @@
 ## v1.0.0 - Initial Public Release
 
-General
+### General
 
-managing single value arrays and arrays of unique objects
-Drive
+* managing single value arrays and arrays of unique objects
 
-simplified folder and file management
-Sheets
+### Drive
 
-easily represent a spreadsheet as an array of objects
-Docs
+* simplified folder and file management
 
-access and interact with a document from a sheet or form
-Gmail
+### Sheets
 
-given data as an array of objects, run a mail merge
+* easily represent a spreadsheet as an array of objects
+
+### Docs
+
+* access and interact with a document from a sheet or form
+
+### Gmail
+
+* given data as an array of objects, run a mail merge
