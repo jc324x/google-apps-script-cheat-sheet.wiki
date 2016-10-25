@@ -1,6 +1,6 @@
 ## v1*
 
-* v1.1.1 - Updates. Merge in Code from Comment Wizard.
+* v1.1.1 - Merge in Code from Comment Wizard.
 * v1.2.0 - Merge in Code from Mega Merge
 * v1.3.0 - Merge in Code from Data Flipper
 
