@@ -11,7 +11,8 @@
 * Standardized argument order (name, object)
 * Standardized function layout and return values
 * Standardized documentation style
-* Improved functions for working with files and folders
+* Improved functions for with managing files and folders
+* Added functions to validate input
 
 ### v0.3-beta // Project Updates & New Development
 ### v0.4-beta // Refinements
