@@ -1,5 +1,3 @@
-## Development Plan
-
 **Beta 01**
   * Standardize naming conventions and style 
 
