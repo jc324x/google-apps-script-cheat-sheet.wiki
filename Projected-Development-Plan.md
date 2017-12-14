@@ -1,6 +1,4 @@
-### v0.1-beta
-**Focus:** Initial beta release
-
+### v0.1-beta // Initial Beta Release
 **Summary:**
 
 * JSDoc 3 Documentation
