@@ -12,6 +12,7 @@
 * Standardized function layout and return values
 * Standardized documentation style
 * Improved functions for working with files and folders
-### v0.3-beta - Project Updates and New Development
-### v0.4-beta - Refinements
-### v0.5-beta - Updates to README.md
+
+### v0.3-beta // Project Updates & New Development
+### v0.4-beta // Refinements
+### v0.5-beta // Updates to README.md
