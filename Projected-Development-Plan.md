@@ -1,8 +1,10 @@
-### v0.1-beta - Initial beta release
+### v0.1-beta
+**Focus:** Initial beta release
 **Summary:**
 * JSDoc 3 Documentation
 * Examples in main.js and README.md
-### v0.2-beta - Standardization and Organization
+### v0.2-beta
+**Focus:** Standardization and Organization
 **Summary:**
 * Standardized naming conventions (validate, check, find, create, arrayOf)
 * Standardized argument order (name, object)
