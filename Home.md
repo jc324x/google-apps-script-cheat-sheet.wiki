@@ -1,6 +1,7 @@
 # Development Plan
 
-## v0.1-beta - Initial Beta Release (2018-07-08)
+## v0.1-beta - Initial Beta Release
+  **Released:** 2018-07-08  
   **Summary:**  
   * Standardize documentation style (JSDoc 3)  
   * Standardize examples in main.js and README.md
@@ -15,7 +16,7 @@
 
 ## v0.3-beta - Updates Projects
   **Summary:**   
-  * Update projects
+  * Update projects and continue development
 
 ## v0.4-beta - Refinements
   **Summary:**  
@@ -25,3 +26,5 @@
 ## v0.5-beta - Release Candidate
   **Summary:**  
   * Release candidate
+
+JSDoc, Markdown and Public Spreadsheet
