@@ -6,29 +6,22 @@
   * Standardize documentation style (JSDoc 3)  
   * Standardize examples in main.js and README.md
 
-## v0.2-beta - Standardization & Organization
-  **Projected Release:** 2018-03
+## v0.1.1-beta - Standardization & Organization
   **Summary:**  
   * Standardize naming conventions  
-  * Standardize argument order (name, object)  
   * Standardize function conventions and return values  
-  * Standardize documentation style  
   * Improve functions for managing files and folders  
-  * Update README.md
+  * Expand documentation
 
-## v0.3-beta - Updates Projects
-  **Project Release:** 2018-08
+## v0.1.2-beta - Updates Projects
   **Summary:**   
-  * Refinements and continued development
-  * Update and release projects
+  * Update and release related projects
+  * Integrate and refine project functions
 
-## v0.4-beta - Refinements
-  **Project Release:** 2018-09
-  **Summary:**  
-  * Refinements and continued development
-  * Launch tech blog
+## v0.1.3-beta - Update README.md & Launch Website
 
-## v0.5-beta - Release Candidate
-  **Project Release:** 2019-01
-  **Summary:**  
-  * Refinements and continued development
+## v0.1.4-beta - Refinements & Continued Development
+
+## v0.2-rc - Release Candidate
+
+## v1.0.0 - Initial Release
