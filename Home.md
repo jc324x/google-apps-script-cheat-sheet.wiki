@@ -7,6 +7,7 @@
   * Standardize examples in main.js and README.md
 
 ## v0.2-beta - Standardization & Organization
+  **Projected Release:** 2018-03
   **Summary:**  
   * Standardize naming conventions  
   * Standardize argument order (name, object)  
@@ -16,14 +17,18 @@
   * Update README.md
 
 ## v0.3-beta - Updates Projects
+  **Project Release:** 2018-08
   **Summary:**   
-  * Update and release projects
   * Refinements and continued development
+  * Update and release projects
 
 ## v0.4-beta - Refinements
+  **Project Release:** 2018-09
   **Summary:**  
   * Refinements and continued development
+  * Launch tech blog
 
 ## v0.5-beta - Release Candidate
+  **Project Release:** 2019-01
   **Summary:**  
   * Refinements and continued development
