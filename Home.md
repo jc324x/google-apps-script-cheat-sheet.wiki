@@ -7,7 +7,7 @@
   * Standardize examples in main.js and README.md
 
 ## v0.1.1-beta - Standardization & Organization
-  **Released:** 2018-01-30
+  **Released:** 2018-01-30 . 
   **Summary:**  
   * Standardize function conventions and return values  
   * Standardize functions for managing files and folders  
