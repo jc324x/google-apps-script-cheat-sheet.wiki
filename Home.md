@@ -37,4 +37,3 @@
 ## v1.0.0 - Initial Release
   **Summary:**
   * Release 1.0.0
-  * Rename project to `google-apps-script-library`
